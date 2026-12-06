@@ -1,0 +1,6 @@
+tensorflow>=2.20
+pyspark>=4.0
+kafka-python>=2.2
+pandas>=2.2,<3
+pyarrow>=17
+pytest>=8
